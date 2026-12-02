@@ -40,9 +40,9 @@ def solve(data):
   if b != None and b <= c:
     return []
   if mq:
-    return z
+    return z[:10]
   p.sort()
-  return p and p[0][0] < -2 and [y[1] for y in p] or []
+  return p and p[0][0] < -2 and [y[1] for y in p[:10]] or []
 C = os.path.commonprefix
 def f(q, n):
   i = len(C([q, n]))
